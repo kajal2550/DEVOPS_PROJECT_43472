@@ -140,7 +140,7 @@ export default function App() {
   return (
     <div className="min-h-screen bg-[#E9ECF4] flex justify-center md:py-4">
       {/* Mobile App Shell */}
-      <div className="w-full md:max-w-[430px] min-h-screen md:min-h-[820px] md:max-h-[900px] bg-white md:rounded-[34px] md:shadow-[0_24px_60px_rgba(15,23,42,0.18)] md:border-[6px] md:border-gray-900/90 flex flex-col overflow-hidden relative">
+      <div className="w-full md:max-w-[430px] h-[100dvh] md:h-[860px] bg-white md:rounded-[34px] md:shadow-[0_24px_60px_rgba(15,23,42,0.18)] md:border-[6px] md:border-gray-900/90 flex flex-col overflow-hidden relative">
         {/* Main Scrollable Viewport */}
         <main
           className="flex-1 overflow-y-auto no-scrollbar"
