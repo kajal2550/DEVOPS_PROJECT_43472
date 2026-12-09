@@ -273,6 +273,28 @@ export default function App() {
           />
         )}
 
+        {/* Small Fullscreen Toggle Button (Bottom-Right Corner) */}
+        <button
+          type="button"
+          onClick={() => {
+            if (!document.fullscreenElement) {
+              document.documentElement.requestFullscreen?.().catch(() => {});
+            } else {
+              document.exitFullscreen?.().catch(() => {});
+            }
+          }}
+          title="Toggle Fullscreen Mode"
+          aria-label="Toggle Fullscreen Mode"
+          className="fixed bottom-16 right-3 sm:absolute sm:bottom-16 sm:right-3 z-30 w-8 h-8 rounded-full bg-white shadow-md border border-gray-200 flex items-center justify-center hover:scale-105 active:scale-95 transition cursor-pointer"
+        >
+          <svg viewBox="0 0 24 24" className="w-4 h-4" fill="none" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M9 4v5H4" stroke="#52B700" />
+            <path d="M15 4v5h5" stroke="#374151" />
+            <path d="M9 20v-5H4" stroke="#374151" />
+            <path d="M15 20v-5h5" stroke="#374151" />
+          </svg>
+        </button>
+
         {/* Win iPhone 17 Contest Modal */}
         {showWinModal && (
           <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-[2px] flex items-end sm:items-center justify-center animate-fade-in">
