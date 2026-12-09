@@ -98,6 +98,16 @@ export default function App() {
     loadBootstrap();
   }, [loadBootstrap]);
 
+  useEffect(() => {
+    const enterFullscreenOnFirstTap = () => {
+      if (!document.fullscreenElement) {
+        document.documentElement.requestFullscreen?.().catch(() => {});
+      }
+    };
+    window.addEventListener('pointerdown', enterFullscreenOnFirstTap, { once: true });
+    return () => window.removeEventListener('pointerdown', enterFullscreenOnFirstTap);
+  }, []);
+
   const handleOpenFlights = () => {
     if (!data.account?.travel_unlocked) {
       setShowTravelSheet(true);
