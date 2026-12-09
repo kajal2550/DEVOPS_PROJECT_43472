@@ -242,8 +242,8 @@ export default function PayFlowModal({ initialMode = 'scan', onClose, onSuccess 
 
   if (step === 'scan') {
     return (
-      <div className="fixed inset-0 z-50 bg-[#E9ECF4] flex justify-center sm:py-4 animate-fade-in">
-        <div className="w-full max-w-[430px] h-full sm:rounded-[34px] sm:border-[6px] sm:border-gray-900/90 sm:shadow-[0_24px_60px_rgba(15,23,42,0.18)] bg-gradient-to-b from-[#2B26D4] via-[#342EE2] to-[#3B35ED] text-white flex flex-col justify-between px-5 pt-4 pb-6 relative overflow-hidden">
+      <div className="fixed inset-0 z-50 bg-[#E9ECF4] flex justify-center md:py-4 animate-fade-in">
+        <div className="w-full md:max-w-[430px] h-full md:rounded-[34px] md:border-[6px] md:border-gray-900/90 md:shadow-[0_24px_60px_rgba(15,23,42,0.18)] bg-gradient-to-b from-[#2B26D4] via-[#342EE2] to-[#3B35ED] text-white flex flex-col justify-between px-5 pt-4 pb-6 relative overflow-hidden">
           <header className="flex items-center justify-between z-10">
             <button
               type="button"
@@ -325,10 +325,10 @@ export default function PayFlowModal({ initialMode = 'scan', onClose, onSuccess 
   if (step === 'checkout') {
     const validAmount = Number(amount) > 0;
     return (
-      <div className="fixed inset-0 z-50 bg-[#E9ECF4] flex justify-center sm:py-4 animate-fade-in">
+      <div className="fixed inset-0 z-50 bg-[#E9ECF4] flex justify-center md:py-4 animate-fade-in">
         <form
           onSubmit={handleCheckoutSubmit}
-          className="w-full max-w-[430px] h-full bg-white sm:rounded-[34px] sm:border-[6px] sm:border-gray-900/90 sm:shadow-[0_24px_60px_rgba(15,23,42,0.18)] flex flex-col justify-between px-5 pt-4 pb-6"
+          className="w-full md:max-w-[430px] h-full bg-white md:rounded-[34px] md:border-[6px] md:border-gray-900/90 md:shadow-[0_24px_60px_rgba(15,23,42,0.18)] flex flex-col justify-between px-5 pt-4 pb-6"
         >
           <div>
             <button
@@ -439,8 +439,8 @@ export default function PayFlowModal({ initialMode = 'scan', onClose, onSuccess 
 
   if (step === 'processing') {
     return (
-      <div className="fixed inset-0 z-50 bg-[#E9ECF4] flex justify-center sm:py-4 animate-fade-in">
-        <div className="w-full max-w-[430px] h-full bg-[#F5F5F7] sm:rounded-[34px] sm:border-[6px] sm:border-gray-900/90 sm:shadow-[0_24px_60px_rgba(15,23,42,0.18)] flex flex-col items-center justify-between px-6 py-10 text-center relative overflow-hidden">
+      <div className="fixed inset-0 z-50 bg-[#E9ECF4] flex justify-center md:py-4 animate-fade-in">
+        <div className="w-full md:max-w-[430px] h-full bg-[#F5F5F7] md:rounded-[34px] md:border-[6px] md:border-gray-900/90 md:shadow-[0_24px_60px_rgba(15,23,42,0.18)] flex flex-col items-center justify-between px-6 py-10 text-center relative overflow-hidden">
           <div />
           <div className="flex flex-col items-center relative">
             {/* Subtle Gray QR Watermark behind logo */}
@@ -509,9 +509,9 @@ export default function PayFlowModal({ initialMode = 'scan', onClose, onSuccess 
       minute: '2-digit',
     });
     return (
-      <div className="fixed inset-0 z-50 bg-[#E9ECF4] flex justify-center sm:py-4 animate-fade-in">
+      <div className="fixed inset-0 z-50 bg-[#E9ECF4] flex justify-center md:py-4 animate-fade-in">
         <div
-          className="w-full max-w-[430px] h-full sm:rounded-[34px] sm:border-[6px] sm:border-gray-900/90 sm:shadow-[0_24px_60px_rgba(15,23,42,0.18)] flex flex-col justify-between overflow-y-auto no-scrollbar relative"
+          className="w-full md:max-w-[430px] h-full md:rounded-[34px] md:border-[6px] md:border-gray-900/90 md:shadow-[0_24px_60px_rgba(15,23,42,0.18)] flex flex-col justify-between overflow-y-auto no-scrollbar relative"
           style={{
             background:
               'radial-gradient(circle at 50% 68%, #BFCBFF 0%, #E8ECFF 48%, #F8FAFC 100%)',
@@ -670,7 +670,7 @@ export default function PayFlowModal({ initialMode = 'scan', onClose, onSuccess 
 
   return (
     <div className="fixed inset-0 z-40 bg-black/60 backdrop-blur-[2px] flex items-end sm:items-center justify-center animate-fade-in">
-      <div className="w-full max-w-[430px] max-h-[92vh] overflow-y-auto bg-white rounded-t-[28px] sm:rounded-[28px] p-5 shadow-2xl animate-slide-up">
+      <div className="w-full md:max-w-[430px] max-h-[92vh] overflow-y-auto bg-white rounded-t-[28px] md:rounded-[28px] p-5 shadow-2xl animate-slide-up">
         <div className="flex items-center justify-between mb-4">
           <h2 className="text-lg font-extrabold text-gray-900">
             {step === 'recipient' && 'Send Money via superUPI'}
