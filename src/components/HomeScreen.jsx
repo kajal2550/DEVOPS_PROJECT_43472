@@ -124,8 +124,9 @@ export default function HomeScreen({
         {/* FREE GIFT TO FRIENDS Banner */}
         <div className="mt-4 flex items-center justify-between gap-2 px-0.5">
           <button type="button" onClick={onOpenFreeGift} className="text-left group cursor-pointer">
-            <div className="text-[16.5px] font-black uppercase tracking-tight text-white drop-shadow-[0_1px_1px_rgba(30,27,75,0.22)] leading-tight">
-              FREE GIFT TO FRIENDS
+            <div className="text-[17.5px] font-black uppercase tracking-tight drop-shadow-[0_1px_1px_rgba(30,27,75,0.22)] leading-tight">
+              <span className="text-[#B4FA5C]">FREE GIFT</span>{' '}
+              <span className="text-white">TO FRIENDS</span>
             </div>
             <div className="flex items-center gap-1.5 mt-0.5">
               <span className="text-[14px] font-black uppercase tracking-tight text-[#1E1450]">
@@ -231,11 +232,11 @@ export default function HomeScreen({
         </section>
 
         {/* Horizontal Quick Action Cards */}
-        <section className="flex gap-2.5 overflow-x-auto no-scrollbar pb-1">
+        <section className="flex gap-2 overflow-x-auto no-scrollbar pb-1">
           <button
             type="button"
             onClick={onPayMobile}
-            className="min-w-[116px] flex-1 rounded-2xl bg-white p-2.5 text-left border border-gray-100 shadow-[0_3px_12px_rgba(17,24,39,0.04)] hover:shadow-md transition flex flex-col justify-between min-h-[96px] cursor-pointer"
+            className="min-w-[106px] flex-1 rounded-2xl bg-white p-2.5 text-left border border-gray-100 shadow-[0_3px_12px_rgba(17,24,39,0.04)] hover:shadow-md transition flex flex-col justify-between min-h-[92px] cursor-pointer"
           >
             <div className="flex items-start justify-between gap-1">
               <div className="w-7 h-7 rounded-lg bg-fuchsia-100 text-fuchsia-600 flex items-center justify-center shrink-0">
@@ -307,7 +308,7 @@ export default function HomeScreen({
 
         {/* SECTION 2: SALE IS LIVE NOW — Splitstore (Image 1) */}
         <section className="relative rounded-[24px] bg-gradient-to-b from-[#EAE7FF] via-[#F2F0FF] to-[#F7F3FF] px-3.5 pt-4 pb-5 border border-indigo-100/80">
-          <h2 className="text-[22px] font-black tracking-tight uppercase text-[#4B3DE3] leading-none">
+          <h2 className="text-[24px] font-black tracking-tighter uppercase text-[#4B3DE3] leading-none">
             SALE IS LIVE NOW
           </h2>
 
