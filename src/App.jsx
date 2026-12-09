@@ -138,9 +138,9 @@ export default function App() {
   const unreadCount = (data.notifications || []).filter((n) => !n.read).length;
 
   return (
-    <div className="min-h-screen bg-[#E9ECF4] flex justify-center sm:py-4">
+    <div className="min-h-screen bg-[#E9ECF4] flex justify-center md:py-4">
       {/* Mobile App Shell */}
-      <div className="w-full max-w-[430px] min-h-screen sm:min-h-[820px] sm:max-h-[900px] bg-white sm:rounded-[34px] sm:shadow-[0_24px_60px_rgba(15,23,42,0.18)] sm:border-[6px] sm:border-gray-900/90 flex flex-col overflow-hidden relative">
+      <div className="w-full md:max-w-[430px] min-h-screen md:min-h-[820px] md:max-h-[900px] bg-white md:rounded-[34px] md:shadow-[0_24px_60px_rgba(15,23,42,0.18)] md:border-[6px] md:border-gray-900/90 flex flex-col overflow-hidden relative">
         {/* Main Scrollable Viewport */}
         <main
           className="flex-1 overflow-y-auto no-scrollbar"
